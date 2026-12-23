@@ -63,9 +63,14 @@ Compact widget for **DeepSeek Harness** that helps you save on API costs. Offici
 
 ## Совместимость / Compatibility
 
-Нужен DeepSeek Harness с поддержкой клиентских плагинов и слота `shell.overlay`. Баланс берётся из уже авторизованной учётной записи DeepSeek — отдельные токены или API-ключи не требуются.
+- **Работает с официальным аккаунтом / API DeepSeek:** При использовании официального DeepSeek API внутри DeepSeek Harness плагин показывает таймер смены тарифа (Off-Peak ×1 / Peak ×2), текущий баланс (USD + CNY) и расход за день (`Today`).
+- **Без настройки API-ключей:** Баланс считывается автоматически из вашей активной сессии в DeepSeek Harness (требуется поддержка клиентских плагинов и слота `shell.overlay`).
+- **Ограничение для сторонних провайдеров:** Если вы используете сторонних посредников (OpenRouter, локальные модели и т.д.), их баланс не подтягивается, а расписание скидок DeepSeek на них не распространяется.
+- **Works with Official DeepSeek Account / API:** When using the official DeepSeek API inside DeepSeek Harness, the widget displays the tariff countdown (Off-Peak ×1 / Peak ×2), live balance (USD + CNY), and daily spend (`Today`).
+- **No extra API keys needed:** Balance is fetched automatically from your active DSH session (requires client plugin support and the `shell.overlay` slot).
+- **Third-party providers note:** External providers (OpenRouter, local models, etc.) are not supported for balance tracking and do not follow DeepSeek's Off-Peak schedule.
 
-Requires DeepSeek Harness with support for client plugins and the `shell.overlay` slot. The balance comes from the already authorized DeepSeek account — no separate tokens or API keys are required.
+
 
 ## Данные и приватность / Data & Privacy
 
