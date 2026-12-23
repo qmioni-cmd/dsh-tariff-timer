@@ -9,7 +9,7 @@ Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff windo
 - **Обратный отсчёт до смены тарифа по UTC.** Off-Peak ×1: всё время кроме пиковых окон. Peak ×2: Пн–Пт 01:00–04:00 и 06:00–10:00 UTC. Выходные — всегда Off-Peak.
 - **Неоновая шкала прогресса.** Показывает, сколько текущего окна ещё осталось. За 15 минут до смены цифры и полоса начинают пульсировать.
 - **Остаток баланса.** Текущие балансы в USD и CNY (например, `$13.40 + ¥0.05`).
-- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Сегодня` (или `Today` для других языков) под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
+- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Today` под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
 - **Компактное размещение.** Плашка закреплена в правом нижнем углу, не перекрывает полосу прокрутки.
 - **Обновление.** Баланс обновляется раз в 2 минуты и по клику на плашку.
 
@@ -17,7 +17,7 @@ Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff windo
 
 - **UTC tariff countdown.** Off-Peak ×1 outside peak windows; Peak ×2 on Mon–Fri 01:00–04:00 and 06:00–10:00 UTC. Weekends are always Off-Peak.
 - **Neon progress bar** with a pulse animation during the last 15 minutes of a window.
-- **Balance** in USD and CNY, and **today's spend** (00:00–24:00 local time) from the balance snapshots.
+- **Balance** in USD and CNY, and **today's spend** (00:00–24:00 local time) from the balance snapshots. The spend row is labeled `Today` for every user.
 - **Bottom-right overlay**, refreshed every 2 minutes and on click.
 
 ## Установка / Installation

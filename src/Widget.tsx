@@ -213,8 +213,7 @@ export function Widget({ loadBalance }: WidgetProps) {
   const rgb = isPeak ? RED_RGB : GREEN_RGB;
   const hours = String(Math.floor(remainingMinutes / 60)).padStart(2, '0');
   const minutes = String(remainingMinutes % 60).padStart(2, '0');
-  const isRussian = typeof navigator !== 'undefined' && String(navigator.language || '').toLowerCase().startsWith('ru');
-  const todayLabel = isRussian ? 'Сегодня' : 'Today';
+  const todayLabel = 'Today';
 
   return (
     <div
