@@ -9,7 +9,7 @@ Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff windo
 - **Обратный отсчёт до смены тарифа по UTC.** Off-Peak ×1: всё время кроме пиковых окон. Peak ×2: Пн–Пт 01:00–04:00 и 06:00–10:00 UTC. Выходные — всегда Off-Peak.
 - **Неоновая шкала прогресса.** Показывает, сколько текущего окна ещё осталось. За 15 минут до смены цифры и полоса начинают пульсировать.
 - **Остаток баланса.** Текущие балансы в USD и CNY (например, `$13.40 + ¥0.05`).
-- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Сегодня` под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
+- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Сегодня` (или `Today` для других языков) под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
 - **Компактное размещение.** Плашка закреплена в правом нижнем углу, не перекрывает полосу прокрутки.
 - **Обновление.** Баланс обновляется раз в 2 минуты и по клику на плашку.
 
@@ -34,9 +34,23 @@ Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff windo
    `%USERPROFILE%\.dsh\profiles\<профиль>\_plugins\dsh-tariff-timer`.
 2. Перезапустите DeepSeek Harness (при необходимости включите плагин в Plugin Manager).
 
-## Совместимость
+### Via Plugin Market
+
+1. Open DeepSeek Harness → Plugin Market.
+2. Add the link to this GitHub repository.
+3. Install the `dsh-tariff-timer` plugin and restart DSH.
+
+### By copying into the profile
+
+1. Copy the `dsh-tariff-timer` folder into your profile's `_plugins` directory:
+   `%USERPROFILE%\.dsh\profiles\<profile>\_plugins\dsh-tariff-timer`.
+2. Restart DeepSeek Harness (enable the plugin in Plugin Manager if needed).
+
+## Совместимость / Compatibility
 
 Нужен DeepSeek Harness с поддержкой клиентских плагинов и слота `shell.overlay`. Баланс берётся из уже авторизованной учётной записи DeepSeek — отдельные токены или API-ключи не требуются.
+
+Requires DeepSeek Harness with support for client plugins and the `shell.overlay` slot. The balance comes from the already authorized DeepSeek account — no separate tokens or API keys are required.
 
 ## Данные и приватность
 

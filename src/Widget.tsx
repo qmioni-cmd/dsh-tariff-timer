@@ -213,6 +213,8 @@ export function Widget({ loadBalance }: WidgetProps) {
   const rgb = isPeak ? RED_RGB : GREEN_RGB;
   const hours = String(Math.floor(remainingMinutes / 60)).padStart(2, '0');
   const minutes = String(remainingMinutes % 60).padStart(2, '0');
+  const isRussian = typeof navigator !== 'undefined' && String(navigator.language || '').toLowerCase().startsWith('ru');
+  const todayLabel = isRussian ? 'Сегодня' : 'Today';
 
   return (
     <div
@@ -316,7 +318,7 @@ export function Widget({ loadBalance }: WidgetProps) {
               letterSpacing: '0.1px',
             }}
           >
-            <span style={{ color: '#9ca3af' }}>Сегодня</span>
+            <span style={{ color: '#9ca3af' }}>{todayLabel}</span>
             <span style={{ color: spend === '0' ? '#9ca3af' : '#fbbf24' }}>{spend}</span>
           </div>
         </>

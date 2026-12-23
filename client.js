@@ -244,6 +244,8 @@ window.__ModuleLoader__.load({
       const rgb = isPeak ? RED_RGB : GREEN_RGB;
       const hours = String(Math.floor(remainingMinutes / 60)).padStart(2, '0');
       const minutes = String(remainingMinutes % 60).padStart(2, '0');
+      const isRussian = typeof navigator !== 'undefined' && String(navigator.language || '').toLowerCase().startsWith('ru');
+      const todayLabel = isRussian ? 'Сегодня' : 'Today';
 
       const children = [
         h('style', { key: 'css' }, CSS),
@@ -343,7 +345,7 @@ window.__ModuleLoader__.load({
               letterSpacing: '0.1px',
             },
           },
-          h('span', { style: { color: '#9ca3af' } }, 'Сегодня'),
+          h('span', { style: { color: '#9ca3af' } }, todayLabel),
           h('span', { style: { color: spend === '0' ? '#9ca3af' : '#fbbf24' } }, spend),
         ));
       }
