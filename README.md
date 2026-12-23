@@ -4,6 +4,11 @@
 
 Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff window, a neon progress bar, your current balance and today's spend.
 
+<img width="134" height="88" alt="Снимок экрана 2026-12-23 115315" src="https://github.com/user-attachments/assets/08aaa127-13bb-4461-8b73-c5dfa89552bf" />
+
+<img width="1335" height="831" alt="Снимок экрана 2026-12-23 115325" src="https://github.com/user-attachments/assets/6f93ccf3-31d3-4771-9d01-2f3014bd3384" />
+
+
 ## Возможности / Features
 
 - **Обратный отсчёт до смены тарифа по UTC.** Off-Peak ×1: всё время кроме пиковых окон. Peak ×2: Пн–Пт 01:00–04:00 и 06:00–10:00 UTC. Выходные — всегда Off-Peak.
