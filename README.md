@@ -94,6 +94,4 @@ The plugin sends no data anywhere and stores no tokens. The starting balance val
 
 ## Лицензия / License
 
-Лицензия не указана.
-
-No license specified.
+MIT License
