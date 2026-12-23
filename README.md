@@ -52,11 +52,13 @@ Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff windo
 
 Requires DeepSeek Harness with support for client plugins and the `shell.overlay` slot. The balance comes from the already authorized DeepSeek account — no separate tokens or API keys are required.
 
-## Данные и приватность
+## Данные и приватность / Data & Privacy
 
 Плагин не отправляет данные наружу и не хранит токены. Стартовые значения баланса для расчёта расхода за сутки хранятся только в `localStorage` браузера (`dsh-tariff-timer.daily-balance.v1`).
 
-## Структура
+The plugin sends no data anywhere and stores no tokens. The starting balance values used to calculate today's spend are kept only in the browser's `localStorage` (`dsh-tariff-timer.daily-balance.v1`).
+
+## Структура / Project Structure
 
 - `index.js` — серверная часть bundle.
 - `client.js` — собранный браузерный артефакт виджета.
@@ -64,6 +66,14 @@ Requires DeepSeek Harness with support for client plugins and the `shell.overlay
 - `locale/` — русская и английская подписи плагина.
 - `cordis.patch.yml` — подключение плагина в профиль.
 
+- `index.js` — server side of the bundle.
+- `client.js` — compiled browser artifact of the widget.
+- `src/tariff.ts`, `src/Widget.tsx` — source files.
+- `locale/` — Russian and English plugin metadata.
+- `cordis.patch.yml` — connects the plugin to the profile.
+
 ## Лицензия / License
 
 Лицензия не указана.
+
+No license specified.
