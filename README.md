@@ -4,7 +4,8 @@
 
 Compact widget for **DeepSeek Harness** that helps you save on API costs. Official DeepSeek API pricing switches automatically based on UTC time between **Off-Peak (50% cheaper)** and **Peak (2x more expensive)** windows. This overlay shows the active pricing window, a live countdown to the next switch, your current account balance, and today's spend.
 
-<img width="134" height="88" alt="Снимок экрана 2026-12-23 115315" src="https://github.com/user-attachments/assets/19da97fa-5ebc-42d2-8852-ef7ff37d7d09" /><img width="139" height="89" alt="Снимок экрана 2026-12-23 130045" src="https://github.com/user-attachments/assets/5ab41785-fb8e-444c-adff-16b04ec1de29" />
+<img width="134" height="88" alt="Снимок экрана 2026-12-23 115315" src="https://github.com/user-attachments/assets/19da97fa-5ebc-42d2-8852-ef7ff37d7d09" /><img width="139" height="89" alt="Снимок экрана 2026-12-23 130045" src="https://github.com/user-attachments/assets/455215ed-5ebb-4dfc-8364-be6e46aac05f" />
+
 
 
 
