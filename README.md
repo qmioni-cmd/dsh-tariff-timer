@@ -1,29 +1,39 @@
 # dsh-tariff-timer
 
-Компактный виджет для DeepSeek Harness: показывает, сколько осталось до смены тарифного окна DeepSeek API и сколько вы уже потратили за сегодня.
+Компактный виджет для **DeepSeek Harness**, который помогает экономить на запросах к API. В официальном API DeepSeek действуют два тарифа, привязанных ко времени по UTC: **выгодный базовый (Off-Peak, в 2 раза дешевле)** и **пиковый (Peak, в 2 раза дороже)**. Виджет в реальном времени показывает, какой тариф действует сейчас, сколько осталось до его смены, ваш текущий баланс и сумму, потраченную за сегодня.
 
-Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff window, a neon progress bar, your current balance and today's spend.
+Compact widget for **DeepSeek Harness** that helps you save on API costs. Official DeepSeek API pricing switches automatically based on UTC time between **Off-Peak (50% cheaper)** and **Peak (2x more expensive)** windows. This overlay shows the active pricing window, a live countdown to the next switch, your current account balance, and today's spend.
 
-<img width="134" height="88" alt="Снимок экрана 2026-12-23 115315" src="https://github.com/user-attachments/assets/08aaa127-13bb-4461-8b73-c5dfa89552bf" />
+<img width="134" height="88" alt="Снимок экрана 2026-12-23 115315" src="https://github.com/user-attachments/assets/19da97fa-5ebc-42d2-8852-ef7ff37d7d09" />
 
-<img width="1335" height="831" alt="Снимок экрана 2026-12-23 115325" src="https://github.com/user-attachments/assets/6f93ccf3-31d3-4771-9d01-2f3014bd3384" />
 
+## Зачем это нужно / Why Use This?
+
+- **Экономия до 50% на токенах:** Вы сразу видите по цвету индикатора, когда лучше запускать тяжёлые задачи и длинные контексты (зелёный режим — базовый тариф ×1), а когда стоит сделать паузу (красный режим — пиковый тариф ×2).
+- **Save up to 50% on tokens:** Instantly see whether it's a low-cost Off-Peak window (neon green, ×1 rate) or an expensive Peak window (neon red, ×2 rate) before sending heavy prompts.
 
 ## Возможности / Features
 
-- **Обратный отсчёт до смены тарифа по UTC.** Off-Peak ×1: всё время кроме пиковых окон. Peak ×2: Пн–Пт 01:00–04:00 и 06:00–10:00 UTC. Выходные — всегда Off-Peak.
-- **Неоновая шкала прогресса.** Показывает, сколько текущего окна ещё осталось. За 15 минут до смены цифры и полоса начинают пульсировать.
-- **Остаток баланса.** Текущие балансы в USD и CNY (например, `$13.40 + ¥0.05`).
-- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Today` под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
-- **Компактное размещение.** Плашка закреплена в правом нижнем углу, не перекрывает полосу прокрутки.
-- **Обновление.** Баланс обновляется раз в 2 минуты и по клику на плашку.
+- **Обратный отсчёт до смены тарифа по UTC:**
+  - 🟢 **Зелёный режим (Off-Peak ×1, скидка 50%):** всё время в будни вне пиковых часов, а также **круглосуточно в субботу и воскресенье**.
+  - 🔴 **Красный режим (Peak ×2, пиковый тариф):** с понедельника по пятницу с **01:00 до 04:00 UTC** и с **06:00 до 10:00 UTC**.
+- **Неоновая шкала прогресса:** Плавно уменьшается по мере истечения текущего окна. За **15 минут** до смены тарифа цифры и полоса начинают пульсировать.
+- **Остаток баланса:** Отображает текущие средства в USD и CNY (например, `$13.40 + ¥0.05`).
+- **Расход за сегодня (`Today`, 00:00–24:00 по локальному времени):** Показывает, сколько потрачено с начала суток (`0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`). Автоматически корректируется при пополнении счёта.
+- **Компактность:** Закреплён в правом нижнем углу и не перекрывает полосу прокрутки или поле ввода.
 
-### English
+### English Features
 
-- **UTC tariff countdown.** Off-Peak ×1 outside peak windows; Peak ×2 on Mon–Fri 01:00–04:00 and 06:00–10:00 UTC. Weekends are always Off-Peak.
-- **Neon progress bar** with a pulse animation during the last 15 minutes of a window.
-- **Balance** in USD and CNY, and **today's spend** (00:00–24:00 local time) from the balance snapshots. The spend row is labeled `Today` for every user.
-- **Bottom-right overlay**, refreshed every 2 minutes and on click.
+- **UTC Pricing Window Countdown:**
+  - 🟢 **Green (Off-Peak ×1, 50% off):** All non-peak hours on weekdays + **24/7 on weekends (Sat–Sun UTC)**.
+  - 🔴 **Red (Peak ×2):** Monday–Friday **01:00–04:00 UTC** and **06:00–10:00 UTC**.
+- **Neon Progress Bar:** Shrinks smoothly as the current window expires and pulses during the **last 15 minutes** before a rate switch.
+- **Live Balance:** Displays your remaining USD and CNY balances (`$13.40 + ¥0.05`).
+- **Today's Spend (`Today`, 00:00–24:00 local time):** Tracks daily usage (`0`, `$0.05`, `¥0.15`, or `$0.05 + ¥0.20`) and auto-adjusts if you top up your balance.
+- **Unobtrusive Overlay:** Fixed in the bottom-right corner without blocking chat messages or the scrollbar.
+
+<img width="1335" height="831" alt="Снимок экрана 2026-12-23 115325" src="https://github.com/user-attachments/assets/507c3941-8b5a-4ae7-977b-12147cbd04d3" />
+
 
 ## Установка / Installation
 
