@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tariff timer",
+    "description": "Compact widget with a countdown to the next UTC tariff-mode switch."
+  }
+}

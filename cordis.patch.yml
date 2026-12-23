@@ -1,0 +1,3 @@
+- insert:
+    - id: tariff-timer
+      name: dsh-tariff-timer

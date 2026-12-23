@@ -1,0 +1,55 @@
+# dsh-tariff-timer
+
+Компактный виджет для DeepSeek Harness: показывает, сколько осталось до смены тарифного окна DeepSeek API и сколько вы уже потратили за сегодня.
+
+Compact DeepSeek Harness widget: countdown to the next DeepSeek API tariff window, a neon progress bar, your current balance and today's spend.
+
+## Возможности / Features
+
+- **Обратный отсчёт до смены тарифа по UTC.** Off-Peak ×1: всё время кроме пиковых окон. Peak ×2: Пн–Пт 01:00–04:00 и 06:00–10:00 UTC. Выходные — всегда Off-Peak.
+- **Неоновая шкала прогресса.** Показывает, сколько текущего окна ещё осталось. За 15 минут до смены цифры и полоса начинают пульсировать.
+- **Остаток баланса.** Текущие балансы в USD и CNY (например, `$13.40 + ¥0.05`).
+- **Расход за сегодня (00:00–24:00 по локальному времени).** Строка `Сегодня` под разделителем: `0`, `$0.05`, `¥0.15` или `$0.05 + ¥0.20`. Если были пополнения, точка отсчёта расхода сдвигается автоматически.
+- **Компактное размещение.** Плашка закреплена в правом нижнем углу, не перекрывает полосу прокрутки.
+- **Обновление.** Баланс обновляется раз в 2 минуты и по клику на плашку.
+
+### English
+
+- **UTC tariff countdown.** Off-Peak ×1 outside peak windows; Peak ×2 on Mon–Fri 01:00–04:00 and 06:00–10:00 UTC. Weekends are always Off-Peak.
+- **Neon progress bar** with a pulse animation during the last 15 minutes of a window.
+- **Balance** in USD and CNY, and **today's spend** (00:00–24:00 local time) from the balance snapshots.
+- **Bottom-right overlay**, refreshed every 2 minutes and on click.
+
+## Установка / Installation
+
+### Через Plugin Market
+
+1. Откройте DeepSeek Harness → Plugin Market.
+2. Добавьте ссылку на этот GitHub-репозиторий.
+3. Установите плагин `dsh-tariff-timer` и перезапустите DSH.
+
+### Копированием в профиль
+
+1. Скопируйте папку `dsh-tariff-timer` в `_plugins` вашего профиля:
+   `%USERPROFILE%\.dsh\profiles\<профиль>\_plugins\dsh-tariff-timer`.
+2. Перезапустите DeepSeek Harness (при необходимости включите плагин в Plugin Manager).
+
+## Совместимость
+
+Нужен DeepSeek Harness с поддержкой клиентских плагинов и слота `shell.overlay`. Баланс берётся из уже авторизованной учётной записи DeepSeek — отдельные токены или API-ключи не требуются.
+
+## Данные и приватность
+
+Плагин не отправляет данные наружу и не хранит токены. Стартовые значения баланса для расчёта расхода за сутки хранятся только в `localStorage` браузера (`dsh-tariff-timer.daily-balance.v1`).
+
+## Структура
+
+- `index.js` — серверная часть bundle.
+- `client.js` — собранный браузерный артефакт виджета.
+- `src/tariff.ts`, `src/Widget.tsx` — исходники.
+- `locale/` — русская и английская подписи плагина.
+- `cordis.patch.yml` — подключение плагина в профиль.
+
+## Лицензия / License
+
+Лицензия не указана.

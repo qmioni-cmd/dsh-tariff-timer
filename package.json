@@ -1,0 +1,42 @@
+{
+  "name": "dsh-tariff-timer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compact DeepSeek Harness widget: UTC Off-Peak x1 / Peak x2 tariff countdown, neon progress bar, USD/CNY balance and today's spend.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}
